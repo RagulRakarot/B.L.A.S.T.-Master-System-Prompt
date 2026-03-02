@@ -127,7 +127,11 @@ When a Tool fails or an error occurs:
 Plaintext
 
 `├── claude.md          # Project Map & State Tracking
+
 ├── .env               # API Keys/Secrets (Verified in 'Link' phase)
+
 ├── architecture/      # Layer 1: SOPs (The "How-To")
+
 ├── tools/             # Layer 3: Python Scripts (The "Engines")
+
 └── .tmp/              # Temporary Workbench (Intermediates)`
